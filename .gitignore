@@ -1,0 +1,5 @@
+node_modules/
+secret.env
+live/secret.env
+.DS_Store
+*.log

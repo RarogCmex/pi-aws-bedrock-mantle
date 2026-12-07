@@ -1,0 +1,42 @@
+{
+  "name": "@rarogcmex/pi-aws-bedrock-mantle",
+  "version": "0.1.0",
+  "description": "AWS Bedrock Mantle (bedrock-mantle.{region}.api.aws) provider for pi — multi-prefix routing (/v1, /openai/v1, /anthropic), per-account entitlement discovery, official Bedrock pricing, and ABSK bearer auth.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "aws",
+    "bedrock",
+    "bedrock-mantle",
+    "openai-compat",
+    "anthropic-compat"
+  ],
+  "scripts": {
+    "test": "node --test --import ./test/no-network.ts",
+    "typecheck": "tsc -p tsconfig.json",
+    "check": "npm run typecheck && npm test",
+    "live": "node live/check.ts"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
