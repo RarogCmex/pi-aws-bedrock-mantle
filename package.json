@@ -7,6 +7,14 @@
   "engines": {
     "node": ">=22.19.0"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RarogCmex/pi-aws-bedrock-mantle.git"
+  },
+  "bugs": {
+    "url": "https://github.com/RarogCmex/pi-aws-bedrock-mantle/issues"
+  },
+  "homepage": "https://github.com/RarogCmex/pi-aws-bedrock-mantle#readme",
   "keywords": [
     "pi-package",
     "pi",

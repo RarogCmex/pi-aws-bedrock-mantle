@@ -22,7 +22,7 @@ Using a single provider-level `baseUrl` in `models.json` breaks models that requ
 ### 1. Install / load in `pi`
 
 ```bash
-pi install /path/to/pi-aws-bedrock-mantle
+pi install git:github.com/RarogCmex/pi-aws-bedrock-mantle@main
 ```
 
 Or add the path to `packages` in `~/.pi/agent/settings.json`.
